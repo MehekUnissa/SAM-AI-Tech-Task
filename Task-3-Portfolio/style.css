@@ -956,3 +956,152 @@ button {
         font-size: 7px;
     }
 }
+
+/* ==============================
+   RESUME SECTION
+============================== */
+
+#resume {
+    background: var(--cream);
+}
+
+.resume-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 45px;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.resume-content:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(60, 40, 40, 0.08);
+}
+
+.resume-text h3 {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.resume-text p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 600px;
+    margin: 15px 0 25px;
+}
+
+.resume-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+@media (max-width: 650px) {
+    .resume-content {
+        padding: 25px;
+    }
+
+    .resume-text h3 {
+        font-size: 25px;
+    }
+}
+/* ==============================
+   REFINED RESUME SECTION
+============================== */
+
+#resume {
+    padding: 110px 10%;
+    background: var(--cream);
+}
+
+.resume-heading {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.resume-heading .section-label {
+    display: block;
+    margin-bottom: 22px;
+    color: #98736f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.resume-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(38px, 5vw, 66px);
+    line-height: 1.12;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.resume-heading h2 span {
+    color: #a17c78;
+    font-style: italic;
+}
+
+.resume-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Resume card */
+
+.resume-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    text-align: center;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.resume-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(60, 40, 40, 0.07);
+}
+
+.resume-text h3 {
+    font-family: var(--serif);
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.resume-text p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.resume-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+@media (max-width: 650px) {
+    #resume {
+        padding: 75px 7%;
+    }
+
+    .resume-content {
+        padding: 30px 20px;
+    }
+
+    .resume-text h3 {
+        font-size: 26px;
+    }
+}

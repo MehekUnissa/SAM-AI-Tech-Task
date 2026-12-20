@@ -22,7 +22,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 const revealElements = document.querySelectorAll(
     ".section-heading, .about-grid, .about-stats, " +
     ".section-title, .skill-card, .project-card, " +
-    ".experience-item, .contact-content"
+    ".experience-item, .resume-content, .contact-content"
 );
 
 revealElements.forEach(element => {
